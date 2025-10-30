@@ -1,0 +1,20 @@
+name: {{project_name.snakeCase()}}
+packages:
+  - .
+
+scripts:
+  analyze:
+    run: dart analyze .
+    description: Run static analysis across the project.
+  format:
+    run: dart format lib test --set-exit-if-changed
+    description: Check formatting for Dart sources.
+  test:
+    run: flutter test --coverage
+    description: Execute unit and widget tests with coverage output.
+  gen-l10n:
+    run: flutter gen-l10n
+    description: Regenerate localization files.
+  build-runner:
+    run: dart run build_runner build --delete-conflicting-outputs
+    description: Regenerate source files for build_runner driven packages.

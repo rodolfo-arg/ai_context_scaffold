@@ -1,0 +1,13 @@
+name: ai_context_scaffold
+description: Scaffold a Flutter project with AI context folders, feature architecture, and tooling defaults.
+version: 0.1.1
+
+environment:
+  mason: ^0.1.1
+
+vars:
+  project_name:
+    type: string
+    description: Flutter project name (e.g., rode_central)
+    default: ai_context_app
+    prompt: What is the Flutter project name?
